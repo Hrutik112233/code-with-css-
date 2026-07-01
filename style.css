@@ -1,0 +1,67 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: Arial, sans-serif;
+  }
+  
+  body {
+    height: 100vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    background: #e15d0b;
+  }
+  
+  /* Center container like YouTube tutorial */
+  .container {
+    text-align: center;
+  }
+  
+  /* MAIN ANIMATED TEXT */
+  .container h1 {
+    font-size: 80px;
+    font-weight: 900;
+    text-transform: uppercase;
+  
+    /* Gradient background */
+    background: linear-gradient(
+      90deg,
+      #2d038d,
+      #52392e,
+      #00f5ff,
+      #7c3aed,
+      #ff004c
+    );
+  
+    background-size: 300% 100%;
+  
+    /* Important trick */
+    -webkit-background-clip: text;
+    -webkit-text-fill-color: transparent;
+  
+    animation: animateText 5s ease-in-out infinite;
+  }
+  
+  /* SUB TEXT */
+  .container p {
+    margin-top: 10px;
+    font-size: 18px;
+    color: #0f52a3;
+    letter-spacing: 2px;
+  }
+  
+  /* ANIMATION */
+  @keyframes animateText {
+    0% {
+      background-position: 0% 50%;
+    }
+  
+    50% {
+      background-position: 100% 50%;
+    }
+  
+    100% {
+      background-position: 0% 50%;
+    }
+  }
